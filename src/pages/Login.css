@@ -1,0 +1,59 @@
+.registro-usuario-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #f2f2f2;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.registro-usuario-container {
+  width: 400px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+}
+
+.registro-usuario-header {
+  background: #0b57d0;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.registro-usuario-group {
+  margin-bottom: 15px;
+}
+
+.registro-usuario-button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  background: #0b57d0;
+  color: white;
+  cursor: pointer;
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-mensaje {
+  background: white;
+  padding: 24px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.modal-boton {
+  margin-top: 12px;
+  padding: 8px 16px;
+  cursor: pointer;
+}
